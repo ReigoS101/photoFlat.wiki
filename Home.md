@@ -1,4 +1,4 @@
-**Fotograaf Sinu üritusele **
+**Fotograaf Sinu üritusele**
 Veebikeskkonna arendus koosneb kolmest iteratsioonist, mis koosnevad omakorda süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms).
 
 Ärianalüüsis me jõudsime järeldusele, et sellise keskkonna vastu on vajadus olemas ning hetkel alternatiiv Eestis puudub. Süsteemianalüüs koosneb vajalike töökeskkondade valimisest, uurimisest, millised lähtekoodid on olemas, milliseid struktuure ja andmebaasi ülesehitust kasutama peab.
